@@ -78,7 +78,7 @@ function Home() {
                   <h3>Karabuk University</h3>
                 </div>
                 <div className="card-back">
-                  <p>I enjoy building modern software applications.</p>
+                  <p> </p>
                 </div>
               </div>
             </div>
@@ -90,7 +90,7 @@ function Home() {
                   <h3>Siber Vatan</h3>
                 </div>
                 <div className="card-back">
-                  <p>Interested in frontend & backend technologies.</p>
+                  <p> </p>
                 </div>
               </div>
             </div>
@@ -102,7 +102,7 @@ function Home() {
                   <h3>42 Istanbul</h3>
                 </div>
                 <div className="card-back">
-                  <p>I care about clean and modern UI design.</p>
+                  <p> </p>
                 </div>
               </div>
             </div>
@@ -111,12 +111,12 @@ function Home() {
 
         <section id="experience" className="section">
           <h2>Experience</h2>
-          <p>Buraya becerilerini yazacaksın</p>
+          <p> </p>
         </section>
 
         <section id="projects" className="section">
           <h2>Projects</h2>
-          <p>Buraya projelerini yazacaksın</p>
+          <p> </p>
         </section>
       </div>
     </section>
