@@ -245,6 +245,7 @@ h2 {
   border-radius: 15px;
   backface-visibility: hidden;
   overflow: hidden;
+  font-style: italic;
 }
 
 .card-front {

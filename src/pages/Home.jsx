@@ -1,7 +1,11 @@
 import bgImage from "../assets/background.jpg";
 import githubLogo from "../assets/github_logo.png";
 import linkedlinLogo from "../assets/linkedlin_logo.png";
+import mediumLogo from "../assets/medium.png";
 import profileImg from "../assets/Yaren.png";
+import cyberSecurity from "../assets/cybersecurity.jpg";
+import kbüMüh from "../assets/kbuMüh.jpg";
+import kırkIki from "../assets/42.jpg";
 
 function Home() {
   return (
@@ -19,6 +23,7 @@ function Home() {
           <nav className="nav-links">
             <a href="#home">Home</a>
             <a href="#aboutMe">About Me</a>
+            <a href="#education">Education</a>
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
           </nav>
@@ -59,6 +64,15 @@ function Home() {
               >
                 <img src={linkedlinLogo} alt="LinkedIn" />
               </a>
+
+              <a
+                href="https://medium.com/@canliyaren0"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src={mediumLogo} alt="Medium" />
+              </a>
+
             </div>
           </div>
 
@@ -69,16 +83,21 @@ function Home() {
 
         <section id="aboutMe" className="about">
           <h2>About Me</h2>
+          <p> </p>
+        </section>
+
+        <section id="education" className="section">
+          <h2>Education / Organizations</h2>
 
           <div className="cards">
             <div className="card">
               <div className="card-inner">
                 <div className="card-front">
-                  <img src="/images/code.jpg" alt="Karabuk University" />
+                  <img src= {kbüMüh} alt="Karabuk University" />
                   <h3>Karabuk University</h3>
                 </div>
                 <div className="card-back">
-                  <p> </p>
+                  <p>After admission to the Faculty of Engineering in 2021, I completed a rigorous 2-year English preparatory program. Following this language foundation, I transitioned into my departmental courses and have now successfully advanced to my 4th year in Computer Engineering, where I continue to deepen my academic and theoretical knowledge.</p>
                 </div>
               </div>
             </div>
@@ -86,11 +105,11 @@ function Home() {
             <div className="card">
               <div className="card-inner">
                 <div className="card-front">
-                  <img src="/images/web.jpg" alt="Siber Vatan" />
+                  <img src= {cyberSecurity} alt="Siber Vatan" />
                   <h3>Siber Vatan</h3>
                 </div>
                 <div className="card-back">
-                  <p> </p>
+                  <p>As an active participant in the Siber Vatan ecosystem, I focus on both offensive and defensive security simulations. I configure Kali Linux environments to perform reconnaissance with Nmap, automate vulnerability scanning using Nuclei, and conduct hands-on analysis to mitigate web-tier vulnerabilities such as SQL Injection, XSS, and File Inclusion. </p>
                 </div>
               </div>
             </div>
@@ -98,11 +117,11 @@ function Home() {
             <div className="card">
               <div className="card-inner">
                 <div className="card-front">
-                  <img src="/images/design.jpg" alt="42 Istanbul" />
+                  <img src= {kırkIki} alt="42 Istanbul" />
                   <h3>42 Istanbul</h3>
                 </div>
                 <div className="card-back">
-                  <p> </p>
+                  <p>Through the intensive peer-to-peer selection process at 42 Istanbul's Piscine, I immersed myself in the core fundamentals of computer science. Solving complex algorithmic problems using the C programming language allowed me to master low-level memory management and build a disciplined approach to software engineering. </p>
                 </div>
               </div>
             </div>
