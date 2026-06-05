@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react';
 import bgImage from "../assets/background.jpg";
 import githubLogo from "../assets/github_logo.png";
 import linkedlinLogo from "../assets/linkedlin_logo.png";
@@ -8,6 +9,24 @@ import kbüMüh from "../assets/kbuMüh.jpg";
 import kırkIki from "../assets/42.jpg";
 
 function Home() {
+  const [score, setScore] = useState(0);
+  const targetScore = 1167;
+
+  useEffect(() => {
+    let start = 0;
+    const duration = 7500;
+    const counter = setInterval(() => {
+      start += Math.ceil(targetScore / (duration / 20));
+      if (start >= targetScore) {
+        clearInterval(counter);
+        setScore(targetScore);
+      } else {
+        setScore(start);
+      }
+    }, 20);
+
+    return () => clearInterval(counter);
+  }, []);
   return (
     <section
       id="home"
@@ -83,7 +102,20 @@ function Home() {
 
         <section id="aboutMe" className="about">
           <h2>About Me</h2>
-          <p> </p>
+          <p className="description2">
+            I'm a Computer Engineering student at Karabük University, focused on full stack development and cybersecurity. I work across the full stack on web projects and I'm currently expanding into Swift and iOS development.
+            On the security side, I actively develop myself through Siber Vatan and HackViser, where I've participated in CTF competitions and hands-on penetration testing challenges.
+            I enjoy turning complex problems into clean, working software and I'm always building something new.          
+          </p>
+          <div className="hacker-stats-card">
+           <div className="stats-header">
+            <span className="platform-name">HACKVISER ...</span>
+            <span className="platform-score">{score} Points</span>
+           </div>
+           <div className="progress-bar-container">
+            <div className="progress-bar-fill"></div>
+           </div>
+          </div>
         </section>
 
         <section id="education" className="section">
